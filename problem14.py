@@ -10,7 +10,6 @@ def lengthcollatz(n):
         else:
             n = 3*n + 1
         length += 1
-    return length
 
 for i in range(2, 1000000):
     if lengthcollatz(i) > lengthcollatz(n):
